@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Poles & Stairs - Project</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kalnia:wght@100..700&family=Kanit:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<nav class="navbar">
+  <a href="index.html#home">Home</a>
+  <a href="index.html#about">About</a>
+  <a href="index.html#work">Work</a>
+  <a href="index.html#contact">Contact</a>
+</nav>
+
+<section class="page work">
+  <div class="container">
+
+    <div class="project_top">
+      <img class="project_logo" src="Images/polesandstairs.png" alt="Poles and Stairs">
+      <h2>Poles & Stairs</h2>
+      <p>Snake & ladders style game in a 3-floor maze</p>
+    </div>
+
+    <h3>Project Overview</h3>
+    <p>
+      Poles & Stairs is a command-line game simulation where players move through a maze using dice-based movement.
+      The gameplay includes floors, walls, stairs that move players between floors, and poles that slide players down.
+      The goal is to reach and capture the flag.
+    </p>
+
+    <table class="project_table">
+      <tr>
+        <th>Item</th>
+        <th>Details</th>
+      </tr>
+      <tr>
+        <td>Project Type</td>
+        <td>Game simulation (CLI)</td>
+      </tr>
+      <tr>
+        <td>Players</td>
+        <td>3 players (A, B, C)</td>
+      </tr>
+      <tr>
+        <td>Board</td>
+        <td>3 floors, grid-based maze with walls</td>
+      </tr>
+      <tr>
+        <td>Movement</td>
+        <td>Movement dice + direction dice</td>
+      </tr>
+      <tr>
+        <td>Inputs</td>
+        <td>stairs.txt, poles.txt, walls.txt, flag.txt, seed.txt</td>
+      </tr>
+      <tr>
+        <td>Platform</td>
+        <td>Linux terminal</td>
+      </tr>
+    </table>
+
+    <h3>Key Features</h3>
+    <ul>
+      <li>Dice-based movement with changing directions.</li>
+      <li>Stairs move players between floors instantly when activated.</li>
+      <li>Poles slide players from higher floors to lower floors.</li>
+      <li>Walls block movement and force the player to wait until direction changes.</li>
+      <li>Capturing another player sends them back to the starting area (optional rule).</li>
+    </ul>
+
+    <h3>How the Game Works (Brief)</h3>
+    <ul>
+      <li>Players start outside the maze and must roll a 6 to enter.</li>
+      <li>Movement is based on dice rolls, and direction changes every few turns.</li>
+      <li>If a player lands on a stair/pole cell, they are moved to the linked location.</li>
+      <li>The first player to reach the flag wins.</li>
+    </ul>
+
+    <a class="btn" href="index.html#work">Back to Work</a>
+
+  </div>
+</section>
+
+</body>
+</html>
